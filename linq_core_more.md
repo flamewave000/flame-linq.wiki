@@ -9,8 +9,8 @@
 ## Methods
 |Method|Description|
 |-:|:-|
-|[`operator()()`](#unspecialized-invoke-operator)||
-|[`operator<_Ty1,_Ty2>()()`](#specialized-invoke-operator)||
+|[`operator()()`](#unspecialized-invoke-operator)|(Unspecialized `more<_Ty>`) Performs a comparison of the two objects to see if the left is lesser than the right.|
+|[`operator<_Ty1,_Ty2>()()`](#specialized-invoke-operator)|(Specialized `more<>`) Performs a generic comparison of the two objects to see if the left is lesser than the right.|
 
 <br>
 
