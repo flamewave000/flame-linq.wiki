@@ -8,10 +8,10 @@
 ## Defined Types
 |Type|Description|
 |-:|:-|
-|`conversion<_Ret>`|Delegate used for transforming the provided data into a new state which is returned by the call.|
-|`conditional`|Delegate for applying conditions on the provided item and returning a bool result.|
-|`comparison<_Ty2>`|Delegate for comparing two items and returning a bool result.|
-|`merger<_Ty2,_Ret>`|Delegate that is expected to merge two items into a new item which is then returned by the call.|
+|[`conversion<_Ret>`](#conversion)|Delegate used for transforming the provided data into a new state which is returned by the call.|
+|[`conditional`](#conditional)|Delegate for applying conditions on the provided item and returning a bool result.|
+|[`comparison<_Ty2>`](#comparison)|Delegate for comparing two items and returning a bool result.|
+|[`merger<_Ty2,_Ret>`](#merger)|Delegate that is expected to merge two items into a new item which is then returned by the call.|
 
 ## Methods
 |Method|Description|
@@ -30,6 +30,62 @@
 
 <br><br><br><br>
 
+### Conversion
+Delegate used for transforming the provided data into a new state which is returned by the call.
+|||
+|-:|:-|
+|Name|`array<_Ty>::conversion<_Ret>`|
+|Type|`::std::function<_Ret(const _Ty&)>`|
+|Form|`_Ret function(const _Ty &item)`|
+
+[Back to defined types](#defined-types)
+
+---
+<br>
+
+### Conditional
+Delegate for applying conditions on the provided item and returning a bool result.
+|||
+|-:|:-|
+|Name|`array<_Ty>::conditional`|
+|Type|`::std::function<bool(const _Ty&)>`|
+|Form|`bool function(const _Ty &item)`|
+
+[Back to defined types](#defined-types)
+
+---
+<br>
+
+### Comparison
+Delegate for comparing two items and returning a bool result.
+|||
+|-:|:-|
+|Name|`array<_Ty>::comparison<_Ty2>`|
+|Type|`::std::function<bool(const _Ty&, const _Ty2&)>`|
+|Form|`bool function(const _Ty &left, const _Ty2 &right)`|
+
+[Back to defined types](#defined-types)
+
+---
+<br>
+
+### Merger
+Delegate that is expected to merge two items into a new item which is then returned by the call.
+|||
+|-:|:-|
+|Name|`array<_Ty>::merger<_Ty2, _Ret>`|
+|Type|`::std::function<_Ret(const _Ty&, const _Ty2&)>`|
+|Form|`_Ret function(const _Ty &left, const _Ty2 &right)`|
+
+[Back to defined types](#defined-types)
+
+<br>
+
+---
+---
+
+<br>
+
 ### Select
 Performs an item selection which is expected to transform the data in some way and return a new array.
 ```c++
@@ -40,6 +96,7 @@ template<class _Ret>
 void select(const conversion<_Ret> &selector, array<_Ret> &result) const;
 ```
 **Returns** The new array of transformed items.
+
 |Param|Type|Description|
 |-:|:-:|-|
 |`selector`|`array<_Ty>::conversion<_Ret>`|The predicate function to be used for transforming each element.|
@@ -61,6 +118,7 @@ Performs a conditional for filtering the list and returns a new list containing 
 array<_Ty> where(const conditional &condition) const;
 ```
 **Returns** The new list of filtered items.
+
 |Param|Type|Description|
 |-:|:-:|-|
 |`condition`|`array<_Ty>::conditional`|The lambda which determines if an item is to be added to the new list.|
@@ -82,6 +140,7 @@ template<class _Pr>
 inline array<_Ty>& orderby(const _Pr &pred);
 ```
 **Returns** A reference to this list (used for chaining calls).
+
 |Param|Type|Description|
 |-:|:-:|-|
 |`pred`|`_Pr`|Predicate used to determine if the left element should go before the right.|
@@ -108,6 +167,7 @@ template<class _Ty2, class _Ret>
 array<_Ret> join(const array<_Ty2> &arr, const merger<_Ty2, _Ret> &merge, const comparison<_Ty2> &on) const;
 ```
 **Returns** New array of merged or paired items
+
 |Param|Type|Description|
 |-:|:-:|-|
 |`arr`|`array<_Ret>`|Array to be joined with this one.|
@@ -132,7 +192,8 @@ _Ty first(const conditional &condition) const;
 ```
 **Returns** The first item found which satisfies the condition; otherwise an error is thrown.
 
-**Throws** `std::logic_error` if no items satisfy the condition 
+**Throws** `std::logic_error` if no items satisfy the condition.
+
 |Param|Type|Description|
 |-:|:-:|-|
 |`condition`|`linq::conditional`|Conditional lambda to be satisfied.|
@@ -153,6 +214,7 @@ Searches the array for the first item which satisfies the provided condition. Re
 inline _Ty first_or_default(_Ty defaultValue, const conditional &condition) const;
 ```
 **Returns** The first item found which satisfies the condition; otherwise the provided `defaultValue`.
+
 |Param|Type|Description|
 |-:|:-:|-|
 |`defaultValue`|`_Ty`|Default value to be returned if no items satisfy the condition.|
@@ -176,6 +238,7 @@ _Ty last(const conditional &condition) const;
 **Returns** The last item found which satisfies the condition; otherwise an error is thrown.
 
 **Throws** `std::logic_error` if no items satisfy the condition.
+
 |Param|Type|Description|
 |-:|:-:|-|
 |`condition`|`array<_Ty>::conditional`|Condition to be satisfied|
@@ -196,6 +259,7 @@ Searches the array for the last item which satisfies the provided condition. Ret
 _Ty last_or_default(_Ty defaultValue, const conditional &condition) const;
 ```
 **Returns** The last item found which satisfies the condition; otherwise the provided `defaultValue`.
+
 |Param|Type|Description|
 |-:|:-:|-|
 |`defaultValue`|`_Ty`|Default value to be returned if no items satisfy the condition.|
