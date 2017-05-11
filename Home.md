@@ -16,5 +16,5 @@ _Note: Because `linq::array` inherits `std::vector`, it naturally assumes those 
         - [linq::core::more](linq_core_more)
         - [linq::core::merge_pair&lt;_Left,_Right&gt;](linq_core_merge_pair)
     - [linq::array&lt;_Ty&gt;](linq_array)
-- [Macros](macros)
-- [Change Log](ChangeLog)
+- [LINQ Macros](macros)
+- [Change Log](change_log)
