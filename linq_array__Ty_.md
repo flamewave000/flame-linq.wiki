@@ -46,6 +46,7 @@ void select(const conversion<_Ret> &selector, array<_Ret> &result) const;
 |See Also|
 |:-|
 |[`SELECT(1)`]()|
+
 [Back to methods](#methods)
 ---
 <br>
@@ -64,6 +65,7 @@ array<_Ty> where(const conditional &condition) const;
 |See Also|
 |:-|
 |[`WHERE`]()|
+
 [Back to methods](#methods)
 
 ---
@@ -84,7 +86,9 @@ inline array<_Ty>& orderby(const _Pr &pred);
 |See Also|
 |:-|
 |[`ORDERBY(1)`]()|
+
 [Back to methods](#methods)
+
 ---
 <br>
 
@@ -110,6 +114,7 @@ array<_Ret> join(const array<_Ty2> &arr, const merger<_Ty2, _Ret> &merge, const 
 |See Also|
 |:-|
 |[`()`]()|
+
 [Back to methods](#methods)
 
 ---
@@ -128,6 +133,7 @@ Description
 |See Also|
 |:-|
 |[`()`]()|
+
 [Back to methods](#methods)
 
 ---
@@ -146,6 +152,7 @@ Description
 |See Also|
 |:-|
 |[`()`]()|
+
 [Back to methods](#methods)
 
 ---
@@ -164,6 +171,7 @@ Description
 |See Also|
 |:-|
 |[`()`]()|
+
 [Back to methods](#methods)
 
 ---
@@ -182,4 +190,5 @@ Description
 |See Also|
 |:-|
 |[`()`]()|
+
 [Back to methods](#methods)
