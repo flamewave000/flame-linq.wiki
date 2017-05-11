@@ -5,4 +5,5 @@
         - [linq::core::merge_pair&lt;_Left,_Right&gt;](linq_core_merge_pair)
     - [linq::array&lt;_Ty&gt;](linq_array)
 - [LINQ Macros](macros)
-- [Change Log](change_log)
+- [Examples](Examples)
+- [Change Log](ChangeLog)
