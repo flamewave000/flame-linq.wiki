@@ -11,7 +11,7 @@
 
 |Type|Description|
 |-:|:-|
-|[`array<_Ty>`](linq_array__Ty_)|Extension to the standard std::vector class. Provides specialized query methods for processing lists.|
+|[`array<_Ty>`](linq_array)|Extension to the standard std::vector class. Provides specialized query methods for processing lists.|
 
 <br>
 
