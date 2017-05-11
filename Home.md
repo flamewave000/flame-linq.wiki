@@ -10,6 +10,11 @@ There are also a series of macros which have been created to partner with the `l
 _Note: Because `linq::array` inherits `std::vector`, it naturally assumes those iterator features and can be subsequently used within the for-each loop:\
 `for(auto elem : <linq::array>) { }`_
 
-- [linq::array&lt;_Ty&gt;](/linq_array__Ty_)
+- [linq::](/linq)
+    - [linq::core::](/linq_core)
+        - [linq::core::less](/linq_core_less)
+        - [linq::core::more](/linq_core_more)
+        - [linq::core::merge_pair&lt;_Left,_Right&gt;](/linq_core_merge_pair)
+    - [linq::array&lt;_Ty&gt;](/linq_array)
 - [Macros](/macros)
 - [Change Log](/ChangeLog)

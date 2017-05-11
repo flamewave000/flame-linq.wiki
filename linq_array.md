@@ -1,7 +1,8 @@
 # `array<_Ty>`
+
 |||
 |---:|:---|
-|Namespace|`linq`|
+|Namespace|[`linq::`](linq)|
 |Header|`linq.h`|
 |Parent|`std::vector<_Ty>`|
 
