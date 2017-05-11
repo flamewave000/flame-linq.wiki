@@ -31,10 +31,10 @@
 Performs an item selection which is expected to transform the data in some way and return a new array.
 ```c++
 template<class _Ret>
-inline linq::array<_Ret> select(const conversion<_Ret> &selector) const
+inline linq::array<_Ret> select(const conversion<_Ret> &selector) const;
 
 template<class _Ret>
-void select(const conversion<_Ret> &selector, array<_Ret> &result) const
+void select(const conversion<_Ret> &selector, array<_Ret> &result) const;
 ```
 **Returns** The new array of transformed items.
 |Param|Desscription|
@@ -53,7 +53,7 @@ void select(const conversion<_Ret> &selector, array<_Ret> &result) const
 ### Where
 Performs a conditional for filtering the list and returns a new list containing those filtered items.
 ```c++
-array<_Ty> where(const conditional &condition) const
+array<_Ty> where(const conditional &condition) const;
 ```
 **Returns** The new list of filtered items.
 |Param|Description|
@@ -73,7 +73,7 @@ array<_Ty> where(const conditional &condition) const
 Performs a sort on this list.
 ```c++
 template<class _Pr>
-inline array<_Ty>& orderby(const _Pr &pred)
+inline array<_Ty>& orderby(const _Pr &pred);
 ```
 **Returns** A reference to this list (used for chaining calls).
 |Param|Description|
@@ -94,12 +94,12 @@ Performs a join on the current list and the provided list and performs a merge o
 If a merge predicate is not provided, an array of `linq::core::merge_pair` will be returned.
 ```c++
 template<class _Ty2>
-inline array<core::merge_pair<_Ty, _Ty2>> join(const array<_Ty2> &arr, const comparison<_Ty2> &on) const
+inline array<core::merge_pair<_Ty, _Ty2>> join(const array<_Ty2> &arr, const comparison<_Ty2> &on) const;
 
 template<class _Ty2, class _Ret>
-array<_Ret> join(const array<_Ty2> &arr, const merger<_Ty2, _Ret> &merge, const comparison<_Ty2> &on) const
+array<_Ret> join(const array<_Ty2> &arr, const merger<_Ty2, _Ret> &merge, const comparison<_Ty2> &on) const;
 ```
-**Returns**
+**Returns** 
 |Param|Description|
 |:-:|-|
 |`arr`||
