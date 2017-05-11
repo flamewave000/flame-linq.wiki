@@ -1,5 +1,5 @@
-#Home
+[Home](/Home)
 
-#array
+[array](/array)
 
-#Macros
+[Macros](/Macros)
