@@ -1,5 +1,5 @@
-[Home](/Home)
+[Home](Home)
 
-[array](/array)
+[linq::array<_Ty>](array)
 
-[Macros](/Macros)
+[LINQ Macros](macros)
