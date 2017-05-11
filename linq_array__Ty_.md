@@ -32,6 +32,7 @@
 
 ### Conversion
 Delegate used for transforming the provided data into a new state which is returned by the call.
+
 |||
 |-:|:-|
 |Name|`array<_Ty>::conversion<_Ret>`|
@@ -45,6 +46,7 @@ Delegate used for transforming the provided data into a new state which is retur
 
 ### Conditional
 Delegate for applying conditions on the provided item and returning a bool result.
+
 |||
 |-:|:-|
 |Name|`array<_Ty>::conditional`|
@@ -58,6 +60,7 @@ Delegate for applying conditions on the provided item and returning a bool resul
 
 ### Comparison
 Delegate for comparing two items and returning a bool result.
+
 |||
 |-:|:-|
 |Name|`array<_Ty>::comparison<_Ty2>`|
@@ -71,6 +74,7 @@ Delegate for comparing two items and returning a bool result.
 
 ### Merger
 Delegate that is expected to merge two items into a new item which is then returned by the call.
+
 |||
 |-:|:-|
 |Name|`array<_Ty>::merger<_Ty2, _Ret>`|
